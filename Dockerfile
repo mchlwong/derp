@@ -1,4 +1,4 @@
-FROM golang:1.24.4-alpine AS builder
+FROM golang:1.27-alpine AS builder
 RUN go install tailscale.com/cmd/derper@main
 
 FROM alpine
